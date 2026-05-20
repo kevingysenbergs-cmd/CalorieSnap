@@ -1,0 +1,6 @@
+{
+  "name": "CalorieSnap",
+  "description": "An intuitive meal calorie calculator with automatic AI-powered nutritional lookup.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
